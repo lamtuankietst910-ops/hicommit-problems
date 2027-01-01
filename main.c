@@ -1,5 +1,5 @@
 #include <stdio.h>
-increase(int x, int k)
+int increase( int x,int k)
 {
  return x+k; 
 }
