@@ -6,6 +6,6 @@ int main() {
   scanf("%d",&b);
   int hieu;
   hieu = a - b;
-  printf(" %d", hieu);
+  printf("%d", hieu);
   return 0;
 }
