@@ -4,8 +4,10 @@ int main() {
   int x, k;
   scanf("%d",&x);
   scanf("%d",&k);
-  int tong;
-  tong = x + k;
-  printf("%d %d",x,tong);
+  printf("%d %d",x,increase(x,k));
   return 0;
+}
+increase(int x,int k)
+{
+ return x+k; 
 }
