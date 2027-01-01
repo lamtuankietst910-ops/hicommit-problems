@@ -5,7 +5,7 @@ int main() {
   scanf("%d",&a);
   scanf("%d",&b);
   int hieu;
-  hieu = a -b;
-  printf("\n",hieu);
+  hieu = a - b;
+  printf("\n %d", hieu);
   return 0;
 }
