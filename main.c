@@ -3,7 +3,7 @@ increase(int x, int k);
 int main() {
   int x, k;
   scanf("%d",&x);
-  scanf("%d",&a);
+  scanf("%d",&k);
   int tong;
   tong = x + k;
   printf("%d %d",x,tong);
